@@ -1,0 +1,581 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أنوار الجنتين للتجارة | منذ 1980</title>
+    <meta name="description" content="أنوار الجنتين للتجارة – الوكيل المعتمد لمنتجات Vertex وJHG والكهرباء والسباكة في اليمن. فروع في صنعاء وعدن.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --v-green: #1a5d1a;
+            --v-yellow: #fbc02d;
+            --j-blue: #0d47a1;
+        }
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #fdfdfd;
+            margin: 0;
+            text-align: center;
+            color: #333;
+            line-height: 1.6;
+        }
+        .header {
+            background: linear-gradient(135deg, var(--j-blue), #002171);
+            color: white;
+            padding: 35px 20px;
+            border-bottom: 5px solid var(--v-yellow);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+        .established {
+            background: var(--v-yellow);
+            color: #000;
+            padding: 3px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.85rem;
+            margin-top: 10px;
+            display: inline-block;
+        }
+        .container {
+            padding: 15px;
+            max-width: 1300px;
+            margin: auto;
+        }
+        .section-title {
+            font-size: 1.9rem;
+            margin: 45px 0 25px;
+            color: var(--j-blue);
+            position: relative;
+            display: inline-block;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background: var(--v-yellow);
+            border-radius: 2px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+            gap: 16px;
+            margin-bottom: 30px;
+        }
+        .card {
+            height: 185px;
+            border-radius: 14px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+            transition: all 0.35s ease;
+            text-decoration: none;
+            padding: 10px;
+        }
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+        }
+        .bg-green {
+            background: var(--v-green);
+        }
+        .bg-green::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            border-style: solid;
+            border-width: 36px 36px 0 0;
+            border-color: var(--v-yellow) transparent transparent transparent;
+        }
+        .bg-blue {
+            background: var(--j-blue);
+        }
+        .bg-blue::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            border-style: solid;
+            border-width: 36px 36px 0 0;
+            border-color: #ffffff transparent transparent transparent;
+        }
+        .product-img {
+            max-width: 90%;
+            max-height: 85%;
+            z-index: 2;
+            filter: drop-shadow(0 4px 8px rgba(0,0,0,0.25));
+            transition: transform 0.3s ease;
+        }
+        .card:hover .product-img {
+            transform: scale(1.05);
+        }
+        .price-tag {
+            position: absolute;
+            bottom: 8px;
+            background: rgba(0,0,0,0.7);
+            color: white;
+            font-size: 0.75rem;
+            padding: 3px 10px;
+            border-radius: 12px;
+            z-index: 3;
+            font-weight: bold;
+        }
+        .footer-nav {
+            background: #111;
+            padding: 50px 20px 40px;
+            color: white;
+            margin-top: 60px;
+            border-top: 5px solid var(--v-yellow);
+        }
+        .contact-box {
+            background: #1a1a1a;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 25px;
+            text-align: right;
+            border: 1px solid #333;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+        .branch-title {
+            color: var(--v-yellow);
+            font-size: 1.4rem;
+            display: block;
+            margin-bottom: 12px;
+        }
+        .btn {
+            text-decoration: none;
+            padding: 12px 22px;
+            border-radius: 10px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: white;
+            font-weight: bold;
+            margin: 8px;
+            min-width: 220px;
+            transition: 0.3s;
+            font-size: 1rem;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 12px rgba(0,0,0,0.3);
+        }
+        .btn-wa { background: #25D366; }
+        .btn-fb { background: #1877F2; }
+        .btn-map { background: #ea4335; }
+        .btn-manager { background: #555; }
+        .btn-catalog { background: var(--j-blue); }
+        .btn-channel { 
+            background: linear-gradient(135deg, #00e676, #25D366); 
+            min-width: 280px;
+            font-size: 1.1rem;
+        }
+        .phone-text {
+            display: block;
+            margin: 12px 0;
+            font-size: 1.25rem;
+            direction: ltr;
+            font-weight: bold;
+            color: var(--v-yellow);
+        }
+        .whatsapp-float {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            z-index: 1000;
+            animation: pulse 2s infinite;
+        }
+        .whatsapp-float img {
+            width: 65px;
+            border-radius: 50%;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.6);
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        @media (max-width: 600px) {
+            .grid {
+                grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+                gap: 12px;
+            }
+            .card {
+                height: 160px;
+            }
+            .section-title {
+                font-size: 1.6rem;
+            }
+            .btn {
+                min-width: 200px;
+                padding: 10px 18px;
+                font-size: 0.95rem;
+            }
+            .btn-channel {
+                min-width: 220px;
+                font-size: 1rem;
+            }
+        }
+        .branches-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>أنوار الجنتين للتجارة</h1>
+        <div class="established">تأسست عام 1980م</div>
+        <p>الوكيل المعتمد لمنتجات الطاقة الشمسية، الكهرباء، والسباكة</p>
+    </div>
+
+    <div class="container">
+        <!-- VERTEX -->
+        <h2 class="section-title">مجموعة VERTEX</h2>
+        <div class="grid">
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20كشافات%20هناجر" class="card bg-green">
+                <img src="https://i.ibb.co/hj8fX0Y/1766922486.png" alt="كشافات هناجر" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20مراوح%20شفط%20مدور%20٦هنش" class="card bg-green">
+                <img src="https://i.ibb.co/tpRctYRz/1766919677.png" alt="مراوح شفط مدور ٦هنش" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20انفرتر%20سافان%20٣٢٠٠وات" class="card bg-green">
+                <img src="https://i.ibb.co/4gY7R0y4/1766919550.png" alt="انفرتر سافان ٣٢٠٠وات" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20دريل%20كهرباء%20هلتي%20وعادي" class="card bg-green">
+                <img src="https://i.ibb.co/pqQPjMw/1766854959.png" alt="دريل كهرباء هلتي وعادي" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20تويل%20حجري%20e27" class="card bg-green">
+                <img src="https://i.ibb.co/DHfC2CSq/1766854821.png" alt="تويل حجري e27" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20توصيلات%20كهرباء" class="card bg-green">
+                <img src="https://i.ibb.co/k2gv3twB/1766854663.png" alt="توصيلات كهرباء" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20سخان%20شمسي" class="card bg-green">
+                <img src="https://i.ibb.co/Mkx9SSGs/1766854144.png" alt="سخان شمسي" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20مفاتيح%20علاقي" class="card bg-green">
+                <img src="https://i.ibb.co/GQ3pxJYH/1766854391.png" alt="مفاتيح علاقي" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20شرايح%20كشافات%20كهرباء" class="card bg-green">
+                <img src="https://i.ibb.co/HDXnhVyF/1766853176.png" alt="شرايح كشافات كهرباء" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20مراوح%20شفط%20بلاستيك%20مربع" class="card bg-green">
+                <img src="https://i.ibb.co/WdwRJS2/1766839668.png" alt="مراوح شفط بلاستيك مربع" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20لمبات%20غماز%20دوار%20متحرك%20ديسكو" class="card bg-green">
+                <img src="https://i.ibb.co/KcpX5d7x/1766839541.png" alt="لمبات غماز دوار متحرك دسكو" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20قسامات%20واتربرف" class="card bg-green">
+                <img src="https://i.ibb.co/N2wtmHwx/1766839436.png" alt="قسامات واتربرف" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20سكاكين%20تماتيك" class="card bg-green">
+                <img src="https://i.ibb.co/XxmRz1ry/1766839382.png" alt="سكاكين تماتيك" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20قواعد%20ديكور%20نواعم" class="card bg-green">
+                <img src="https://i.ibb.co/4gMhfRsR/1766839300.png" alt="قواعد ديكور نواعم" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20سكاكين%20قلاب%20برتقالي" class="card bg-green">
+                <img src="https://i.ibb.co/DgpNp7DJ/1766839212.png" alt="سكاكين قلاب برتقالي" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20مضارب%20نامس" class="card bg-green">
+                <img src="https://i.ibb.co/0Rm9jRyM/1766839002.png" alt="مضارب نامس" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20سكاكين%20تماتيك%20شنجوفر" class="card bg-green">
+                <img src="https://i.ibb.co/s9QVx3s3/1766838678.png" alt="سكاكين تماتيك شنجوفر" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20بطاريات%20اسيت%20٧٠امبير" class="card bg-green">
+                <img src="https://i.ibb.co/jv9ypDBk/1766838568.png" alt="بطاريات اسيت ٧٠امبير" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20كسافات%20كهرباء%20سمكه" class="card bg-green">
+                <img src="https://i.ibb.co/60dJbGX2/1766838468.png" alt="كسافات كهرباء سمكه" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20لي%20اضاءه%20وايرلس" class="card bg-green">
+                <img src="https://i.ibb.co/bMxqNfrh/1766837931.png" alt="لي اضاءه وايرلس" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20كشافات%20شمسيه%20لوح%20مدمج%20٣٠٠وات" class="card bg-green">
+                <img src="https://i.ibb.co/XrYX20L3/1766837418.png" alt="كشافات شمسيه لوح مدمج ٣٠٠وات" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20قواعد%20ديكور%20عدسه%20ثلاثه%20الوان" class="card bg-green">
+                <img src="https://i.ibb.co/1YLjkHYq/1765974231208.png" alt="قواعد ديكور عدسه ثلاثه الوان" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20قواعد%20ديكور%20نواعم%20مدور%20٣%20الوان" class="card bg-green">
+                <img src="https://i.ibb.co/cKbsmMGD/1765973896394.png" alt="قواعد ديكور نواعم مدور ٣ الوان" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20قواعد%20ديكور%20منقش" class="card bg-green">
+                <img src="https://i.ibb.co/9mVpkjn2/1765973695724.png" alt="قواعد ديكور منقش" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20توصيلات%20تلفون%20مكنش" class="card bg-green">
+                <img src="https://i.ibb.co/Kj4QJ5Ck/1765973375637.png" alt="توصيلات تلفون مكنش" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20مشتركات%20١٣امبير%20عظم" class="card bg-green">
+                <img src="https://i.ibb.co/wZYn4Wgf/1765973053429.png" alt="مشتركات ١٣امبير عظم" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20لي%20تضاءه%20كوب%20لاصق" class="card bg-green">
+                <img src="https://i.ibb.co/4Z1jxdBd/1765972959029.png" alt="لي تضاءه كوب لاصق" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20بلاكات%20مع%20الusb" class="card bg-green">
+                <img src="https://i.ibb.co/PsykqBDY/1765972836627.png" alt="بلاكات مع الusb" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20شرايح%20لمبات%20ليد" class="card bg-green">
+                <img src="https://i.ibb.co/7dGQbjwS/1765972260295.png" alt="شرايح لمبات ليد" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20صناديق%20طبالين%20واتربرف" class="card bg-green">
+                <img src="https://i.ibb.co/2YPQ5Fv2/20251212-210737.png" alt="صناديق طبالين واتربرف" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20فيوزات%20عظم%20ابيض" class="card bg-green">
+                <img src="https://i.ibb.co/XxVHvNgm/IMG-20251210-WA0251.jpg" alt="فيوزات عظم ابيض" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20جهاز%20قاتل%20الحشرات" class="card bg-green">
+                <img src="https://i.ibb.co/XrBBTFcX/IMG-20251210-WA0250.jpg" alt="جهاز قاتل الحشرات" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20كشافات%20شمسيه%20موديل%20١٨٨" class="card bg-green">
+                <img src="https://i.ibb.co/wFhqRhL0/IMG-20251210-WA0249.jpg" alt="كشافات شمسيه موديل ١٨٨" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20كشافات%20كهرباء%20ميداني%20موجه" class="card bg-green">
+                <img src="https://i.ibb.co/bjXtbYBD/IMG-20251210-WA0248.jpg" alt="كشافات كهرباء ميداني موجه" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20سكاكين%20قلاب%20نحاس" class="card bg-green">
+                <img src="https://i.ibb.co/V0cMJnR6/1765391175853.png" alt="سكاكين قلاب نحاس" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20كروت%20مراوح%20سقف" class="card bg-green">
+                <img src="https://i.ibb.co/rR1mn39P/1765391119730.png" alt="كروت مراوح سقف" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20قبب%20سور" class="card bg-green">
+                <img src="https://i.ibb.co/q3R9YhHR/1765391068526.png" alt="قبب سور" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20توصيلات%20كهرباء%20بدون%20سلك" class="card bg-green">
+                <img src="https://i.ibb.co/jvLYNbTv/1765391012523.png" alt="توصيلات كهرباء بدون سلك" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20سخان%20كهرباء%20يدوي" class="card bg-green">
+                <img src="https://i.ibb.co/SwMYK6kb/20251207-142552.png" alt="سخان كهرباء يدوي" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20كليبات%20مواصير%20بلاستيك" class="card bg-green">
+                <img src="https://i.ibb.co/kgHP7mfJ/20251206-224105.png" alt="كليبات مواصير بلاستيك" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20كتلي%20كهرباء" class="card bg-green">
+                <img src="https://i.ibb.co/1tpzm2sT/20251206-231034.png" alt="كتلي كهرباء" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20كشافات%20راس%20ليد" class="card bg-green">
+                <img src="https://i.ibb.co/5gftMKjB/20251206-230645.png" alt="كشافات راس ليد" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20توصيلات%20لابتوب" class="card bg-green">
+                <img src="https://i.ibb.co/JRpB38Ct/20251206-225748.png" alt="توصيلات لابتوب" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20سهاري%20ليد" class="card bg-green">
+                <img src="https://i.ibb.co/dwM3SxMb/20251206-224623.png" alt="سهاري ليد" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20نفاخات%20هواء" class="card bg-green">
+                <img src="https://i.ibb.co/mrkmdMVB/IMG-20230220-WA0303.jpg" alt="نفاخات هواء" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20قواعد%20ديكور%20متعدد%20الاحجام" class="card bg-green">
+                <img src="https://i.ibb.co/nMQyH0ZX/IMG-20230206-WA0212.jpg" alt="قواعد ديكور متعدد الاحجام" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+        </div>
+
+        <!-- JHG -->
+        <h2 class="section-title">مجموعة JHG</h2>
+        <div class="grid">
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20اقفال%20جانبي" class="card bg-blue">
+                <img src="https://i.ibb.co/JFKYfWYT/1766923201.png" alt="اقفال جانبي" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20مراوح%20سقف%2060*60" class="card bg-blue">
+                <img src="https://i.ibb.co/hJwrQcps/1766922912.png" alt="مراوح سقف 60*60" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20اقفال%20ريفر" class="card bg-blue">
+                <img src="https://i.ibb.co/hJwrQcps/1766922912.png" alt="اقفال ريفر" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20سلاسل%20مقطع" class="card bg-blue">
+                <img src="https://i.ibb.co/xS3R9sNL/1766922573.png" alt="سلاسل مقطع" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20مكينه%20صنع%20الطحينيه" class="card bg-blue">
+                <img src="https://i.ibb.co/5xB6B13T/1766922245.png" alt="مكينه صنع الطحينيه" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20لمبات%20ليد%20ثلاثه%20الوان" class="card bg-blue">
+                <img src="https://i.ibb.co/B2hPGvcF/1766921801.png" alt="لمبات ليد ثلاثه الوان" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20قطع%20سخان%20شمسي%20نحاس" class="card bg-blue">
+                <img src="https://i.ibb.co/gbXpFvqq/1766921665.png" alt="قطع سخان شمسي نحاس" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20خلاطات%20وحنفيات" class="card bg-blue">
+                <img src="https://i.ibb.co/VYMyXRLd/1766164688799.png" alt="خلاطات وحنفيات" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20مراوح%20شفط%20بلاستيك%20نظامين" class="card bg-blue">
+                <img src="https://i.ibb.co/xtC2fM5C/1765393461310.jpg" alt="مراوح شفط بلاستيك نظامين" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20مراوح%20تربو" class="card bg-blue">
+                <img src="https://i.ibb.co/0VzyDqQS/1765393903840.jpg" alt="مراوح تربو" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20كشافات%20شمسيه%20موجه%20ابو%20لوح" class="card bg-blue">
+                <img src="https://i.ibb.co/9H5KVqhT/1765394045362.jpg" alt="كشافات شمسيه موجه ابو لوح" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20لمبات%20حساس%20حركه" class="card bg-blue">
+                <img src="https://i.ibb.co/ZzxFRXDx/1765394703665.jpg" alt="لمبات حساس حركه" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20باور%20سابلي%20١٢فولت" class="card bg-blue">
+                <img src="https://i.ibb.co/N2jWm4qn/1765394892140.jpg" alt="باور سابلي ١٢فولت" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20مراوح%20سقف%20باكستاني%20نظامين" class="card bg-blue">
+                <img src="https://i.ibb.co/Q39sQgqr/1765394449460.png" alt="مراوح سقف باكستاني نظامين" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20كابل%20شبكه" class="card bg-blue">
+                <img src="https://i.ibb.co/bjWwHrdg/1765394098181.png" alt="كابل شبكه" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20لمبات%20ليد%20متعدد%20الاحجام" class="card bg-blue">
+                <img src="https://i.ibb.co/JWWJgRHq/1765393796582.png" alt="لمبات ليد متعدد الاحجام" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+        </div>
+
+        <!-- AL-AMEER -->
+        <h2 class="section-title">مجموعة AL-AMEER</h2>
+        <div class="grid">
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20حارس%20كهربائي" class="card bg-green">
+                <img src="https://i.ibb.co/QFxkT2XH/1766854543.png" alt="حارس كهربائي" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20مشتركات%20١٣%20امبير" class="card bg-green">
+                <img src="https://i.ibb.co/MDc9crym/1765973468000.png" alt="مشتركات ١٣ امبير" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+            <a href="https://wa.me/967777261500?text=أريد%20سعر%20شاشات%20الامير" class="card bg-green">
+                <img src="https://i.ibb.co/5WRWKKWR/1765629542979.png" alt="شاشات الامير" class="product-img">
+                <span class="price-tag">اضغط للسعر</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- قسم الفروع الكامل -->
+    <div class="footer-nav">
+        <h2 class="section-title" style="color:white; margin-top:0;">فروعنا</h2>
+
+        <div class="branches-grid">
+            <!-- فرع هايل -->
+            <div class="contact-box">
+                <b class="branch-title"><i class="fas fa-store"></i> فرع صنعاء - شارع هايل</b>
+                <span class="phone-text">777261500</span>
+                <center>
+                    <a href="https://wa.me/967777261500" class="btn btn-wa"><i class="fab fa-whatsapp"></i> واتساب المبيعات</a>
+                    <a href="https://wa.me/967773738752" class="btn btn-manager"><i class="fas fa-user-tie"></i> واتساب المدير</a>
+                    <a href="https://www.google.com/maps/place/your-hail-location" target="_blank" class="btn btn-map"><i class="fas fa-map-marker-alt"></i> خريطة الفرع</a>
+                    <a href="https://www.facebook.com/share/1D3Dm5Ueug/" target="_blank" class="btn btn-fb"><i class="fab fa-facebook-f"></i> الفيسبوك</a>
+                </center>
+            </div>
+
+            <!-- فرع الرقاص -->
+            <div class="contact-box">
+                <b class="branch-title"><i class="fas fa-store"></i> فرع صنعاء - شارع الرقاص</b>
+                <span class="phone-text">770822884</span>
+                <center>
+                    <a href="https://wa.me/967770822884" class="btn btn-wa"><i class="fab fa-whatsapp"></i> واتساب الرقاص</a>
+                    <a href="https://www.google.com/maps/place/your-rakkas-location" target="_blank" class="btn btn-map"><i class="fas fa-map-marker-alt"></i> خريطة الفرع</a>
+                </center>
+            </div>
+
+            <!-- فرع عدن -->
+            <div class="contact-box">
+                <b class="branch-title"><i class="fas fa-store"></i> فرع عدن - الشيخ عثمان (السيلة)</b>
+                <span class="phone-text">773230301</span>
+                <center>
+                    <a href="https://wa.me/967773230301" class="btn btn-wa"><i class="fab fa-whatsapp"></i> واتساب عدن</a>
+                    <a href="https://wa.me/c/9671219198" target="_blank" class="btn btn-catalog"><i class="fas fa-book"></i> عرض الكتالوج</a>
+                    <a href="https://www.google.com/maps/place/your-aden-location" target="_blank" class="btn btn-map"><i class="fas fa-map-marker-alt"></i> خريطة الفرع</a>
+                </center>
+            </div>
+        </div>
+
+        <!-- قناة الواتساب -->
+        <div style="margin-top: 40px;">
+            <a href="https://whatsapp.com/channel/0029Va83ImeIN9ir8QZwlh2Y" target="_blank" class="btn btn-channel">
+                <i class="fab fa-whatsapp"></i> انضم إلى قناتنا الرسمية على الواتساب
+            </a>
+        </div>
+
+        <p style="margin-top: 30px; opacity: 0.8;">محلات أنوار الجنتين - تعامل راقي منذ 1980م</p>
+    </div>
+
+    <!-- زر واتساب عائم -->
+    <a href="https://wa.me/967777261500" class="whatsapp-float" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="واتساب">
+    </a>
+
+</body>
+</html>
